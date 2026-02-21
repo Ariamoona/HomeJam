@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\healthui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\healthui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\sceneswitcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\player controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\player controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\musicvolumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\musicvolumecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\gameoverpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\gameoverpanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\obstacle\\scripts\\clickdiagnostic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\obstacle\\scripts\\clickdiagnostic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|c:\\users\\\u0430\u0440\u0438\u043D\u0430\\homejam\\assets\\obstacle\\scripts\\clickableobstacle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\obstacle\\scripts\\clickableobstacle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\assets\\levelcompletepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63F6A8A0-2714-1F51-F30B-7EC3A3F73CF8}|Assembly-CSharp.csproj|solutionrelative:assets\\levelcompletepanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClickDiagnostic.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Obstacle\\Scripts\\ClickDiagnostic.cs",
+              "RelativeDocumentMoniker": "Assets\\Obstacle\\Scripts\\ClickDiagnostic.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Obstacle\\Scripts\\ClickDiagnostic.cs",
+              "RelativeToolTip": "Assets\\Obstacle\\Scripts\\ClickDiagnostic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:32:52.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClickableObstacle.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Obstacle\\Scripts\\ClickableObstacle.cs",
+              "RelativeDocumentMoniker": "Assets\\Obstacle\\Scripts\\ClickableObstacle.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Obstacle\\Scripts\\ClickableObstacle.cs",
+              "RelativeToolTip": "Assets\\Obstacle\\Scripts\\ClickableObstacle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:30:34.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LevelCompletePanel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\LevelCompletePanel.cs",
+              "RelativeDocumentMoniker": "Assets\\LevelCompletePanel.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\LevelCompletePanel.cs",
+              "RelativeToolTip": "Assets\\LevelCompletePanel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:40:00.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameOverPanel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\GameOverPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\GameOverPanel.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\GameOverPanel.cs",
+              "RelativeToolTip": "Assets\\GameOverPanel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:39:06.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HealthUI.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\HealthUI.cs",
+              "RelativeDocumentMoniker": "Assets\\HealthUI.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\HealthUI.cs",
+              "RelativeToolTip": "Assets\\HealthUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T12:33:28.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MusicVolumeController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\MusicVolumeController.cs",
+              "RelativeDocumentMoniker": "Assets\\MusicVolumeController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\MusicVolumeController.cs",
+              "RelativeToolTip": "Assets\\MusicVolumeController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:57:37.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SceneSwitcher.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\SceneSwitcher.cs",
+              "RelativeDocumentMoniker": "Assets\\SceneSwitcher.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\SceneSwitcher.cs",
+              "RelativeToolTip": "Assets\\SceneSwitcher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:32:44.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\CameraFollow.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\CameraFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:17:00.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player Controller.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Player Controller.cs",
+              "RelativeDocumentMoniker": "Assets\\Player Controller.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0438\u043D\u0430\\Homejam\\Assets\\Player Controller.cs",
+              "RelativeToolTip": "Assets\\Player Controller.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAmwP4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T11:15:48.874Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
